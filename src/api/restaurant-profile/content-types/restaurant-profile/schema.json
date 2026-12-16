@@ -1,0 +1,44 @@
+{
+  "kind": "collectionType",
+  "collectionName": "restaurant_profiles",
+  "info": {
+    "singularName": "restaurant-profile",
+    "pluralName": "restaurant-profiles",
+    "displayName": "Restaurant Profile"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "tagline": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "logo": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": ["images"]
+    },
+    "address": {
+      "type": "string"
+    },
+    "phone": {
+      "type": "string"
+    },
+    "email": {
+      "type": "email"
+    },
+    "openingHours": {
+      "type": "text"
+    },
+    "tenant": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::tenant.tenant",
+      "inversedBy": "profile"
+    }
+  }
+}
